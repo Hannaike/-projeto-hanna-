@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Faça escolhas e descubra como você imagina o futuro da Inteligência Artificial.">
+
+    <meta name="theme-color" content="#01080E">
+
+    <title>Você decide o futuro da IA</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">
+            <span>IA</span>
+        </div>
+
+        <h1>Você decide o futuro da IA</h1>
+
+        <p>
+            Suas escolhas podem transformar o amanhã.
+        </p>
+    </header>
+
+    <main class="caixa-principal">
+
+        <!-- Introdução -->
+
+        <section class="introducao" id="introducao">
+
+            <span class="etiqueta">TECNOLOGIA E FUTURO</span>
+
+            <h2>O futuro está em suas mãos!</h2>
+
+            <p>
+                A Inteligência Artificial está mudando a maneira
+                como vivemos, estudamos e trabalhamos.
+
+                Mas será que estamos preparados para todas
+                essas transformações?
+            </p>
+
+            <p>
+                Responda às perguntas, faça suas escolhas e
+                descubra como você enxerga o futuro da IA.
+            </p>
+
+        </section>
+
+        <!-- Questionário -->
+
+        <section class="questionario" id="questionario">
+
+            <div class="progresso-container">
+
+                <div class="progresso-texto">
+                    <span>Jornada de decisões</span>
+
+                    <span id="contador-perguntas">
+                        0 de 5
+                    </span>
+                </div>
+
+                <progress
+                    id="barra-progresso"
+                    value="0"
+                    max="5">
+                </progress>
+
+            </div>
+
+            <div
+                class="caixa-perguntas"
+                id="caixa-perguntas"
+                aria-live="polite">
+            </div>
+
+            <div
+                class="caixa-alternativas"
+                id="caixa-alternativas">
+            </div>
+
+            <div
+                class="caixa-resultado"
+                id="caixa-resultado"
+                aria-live="polite"
+                hidden>
+
+                <span class="etiqueta">
+                    RESULTADO FINAL
+                </span>
+
+                <h2>Seu futuro com a IA</h2>
+
+                <p class="texto-resultado"></p>
+
+            </div>
+
+        </section>
+
+        <!-- Botões -->
+
+        <div class="acoes">
+
+            <button
+                id="comecar"
+                type="button">
+                Começar jornada
+            </button>
+
+            <button
+                id="reiniciar"
+                type="button"
+                hidden>
+                Refazer questionário
+            </button>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+
+        <p>
+            Projeto educativo sobre Inteligência Artificial
+            e sociedade.
+        </p>
+
+        <p>
+            O futuro da IA também depende de você.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
